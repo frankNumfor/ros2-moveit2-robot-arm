@@ -1,0 +1,14 @@
+# colcon build artifacts
+build/
+install/
+log/
+
+# VSCode workspace/IntelliSense caches
+.vscode/
+
+# demo source video (converted to demo.gif for the README)
+demo_video.mp4
+
+# misc
+*.pyc
+__pycache__/
